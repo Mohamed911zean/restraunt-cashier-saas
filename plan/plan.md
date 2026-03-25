@@ -267,22 +267,17 @@ CREATE POLICY "tenants: own only" ON public.tenants FOR SELECT
 
 ## 📋 Plan Tiers
 
-| Feature              | Free     | Pro          |
+| Feature              | demo     | Pro          |
 |----------------------|----------|--------------|
-| Employees            | 3 max    | Unlimited    |
-| Menu items           | 30 max   | Unlimited    |
-| Orders / month       | 200 max  | Unlimited    |
-| Analytics dashboard  | ❌       | ✅           |
-| Push notifications   | ❌       | ✅           |
-| Priority support     | ❌       | ✅           |
-| Price                | Free     | $19/mo       |
+| Employees            | 2 days & everytning close   | Unlimited    |
+| Menu items           | 2 days & everytning close   | Unlimited    |
+| Orders / month       | 2 days & everytning close  | Unlimited    |
+| Analytics dashboard  | 2 days & everytning close   | ✅           |
+| Push notifications   | 2 days & everytning close    | ✅           |
+| Priority support     | 2 days & everytning close   | ✅           |
+| Price                | Free     | $19/mo    & there's no payment in the website i will add members manually   |
 
-**Upgrading a tenant (manual, after payment received):**
-```sql
-UPDATE public.tenants
-SET plan = 'pro', max_employees = 999, max_items = 999
-WHERE id = 'their-tenant-uuid';
-```
+
 
 ---
 
